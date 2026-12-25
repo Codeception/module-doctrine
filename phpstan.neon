@@ -7,7 +7,7 @@ parameters:
     analyse:
         - tests/data/doctrine_fixtures/TestFixture1.php
         - tests/data/doctrine_fixtures/TestFixture2.php
-        - tests/_support/UnitTester.php
+        - tests/_support
   reportUnmatchedIgnoredErrors: true
   treatPhpDocTypesAsCertain: false
   ignoreErrors:

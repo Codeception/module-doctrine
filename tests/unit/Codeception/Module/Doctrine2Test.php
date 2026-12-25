@@ -595,7 +595,7 @@ final class DoctrineTest extends Unit
         $e1 = new PlainEntity();
         $e2 = new PlainEntity();
         $this->module->haveFakeRepository(PlainEntity::class, [
-            'findBy' => [$e1, $e2],
+            'findBy' => static fn(): array => [$e1, $e2],
         ]);
 
         $entities = $this->em->getRepository(PlainEntity::class)->findBy(['name' => 'test']);
